@@ -1,0 +1,127 @@
+[
+    {
+        "modelType": "gearbox",
+        "modelName": "Gearbox Health Model",
+        "endpointUrl": "http://dt-windmill-gearbox-rs-dev.twin-dev.svc.cluster.local:8000/v1/wind_turbine/gearbox/rules_engine/infer",
+        "inputColumns": [
+            "temperature",
+            "pressure",
+            "speed"
+        ],
+        "headers": {
+            "Content-Type": "application/json",
+            "X-API-Key": "wind-turbine-api"
+        },
+        "timeoutMs": 5000,
+        "sensorTypes": [
+            "wtrm_avg_TrmTmp_Gbx",
+            "wtrm_avg_TrmTmp_GbxOil",
+            "wgen_avg_Spd",
+            "wgdc_avg_TriGri_PwrAt",
+            "wtrm_avg_Gbx_OilPres",
+            "wtrm_avg_TrmTmp_GbxBrg152",
+            "wtrm_avg_TrmTmp_GbxBrg151",
+            "wtrm_avg_TrmTmp_GbxBrg450",
+            "wtrm_avg_TrmTmp_GbxBrg451",
+            "wtrm_avg_TrmTmp_GbxBrg452"
+        ],
+        "influxDbUrl": "http://10.0.0.142:8086",
+        "influxDbToken": "qr01QGD03UfJgiYVK6ncIctfCccCZHpQvuqynMKb8RXf0nnfrFRvi-_VjuyMl3UIjvUx0Mi_wnrCXvrzxvr0WA==",
+        "influxDbOrg": "twinarcprodev",
+        "influxDbBucket": "Rules"
+    },
+    {
+        "modelType": "blade",
+        "modelName": "Blade-Pitch System Model",
+        "endpointUrl": "http://dt-windmill-blade-rs-dev.twin-dev.svc.cluster.local:8000/v1/wind_turbine/blade/rules_engine/",
+        "inputColumns": [
+            "temperature",
+            "stress",
+            "position"
+        ],
+        "headers": {
+            "Content-Type": "application/json",
+            "X-API-Key": "wind-turbine-api"
+        },
+        "timeoutMs": 5000,
+        "sensorTypes": [
+            "wrot_avg_TmpCpt_Bl1",
+            "wrot_avg_TmpHtSinkPco_Bl1",
+            "wrot_avg_RotSt_Bl1_PDU",
+            "wrot_avg_TmpPwrSply_ValBl1",
+            "wrot_avg_TmpCpt_Bl2",
+            "wrot_avg_TmpHtSinkPco_Bl2",
+            "wrot_avg_TmpPDU_ValBl2",
+            "wrot_avg_TmpPwrSply_ValBl2",
+            "wrot_avg_TmpCpt_Bl3",
+            "wrot_avg_TmpHtSinkPco_Bl3",
+            "wrot_avg_TmpPDU_ValBl3",
+            "wrot_avg_TmpPwrSply_ValBl3"
+        ],
+        "influxDbUrl": "http://10.0.0.142:8086",
+        "influxDbToken": "qr01QGD03UfJgiYVK6ncIctfCccCZHpQvuqynMKb8RXf0nnfrFRvi-_VjuyMl3UIjvUx0Mi_wnrCXvrzxvr0WA==",
+        "influxDbOrg": "twinarcprodev",
+        "influxDbBucket": "Rules"
+    },
+    {
+        "modelType": "generator",
+        "modelName": "Generator Health Model",
+        "endpointUrl": "http://dt-windmill-generator-rs-dev.twin-dev.svc.cluster.local:8000/v1/wind_turbine/generator/rules_engine/",
+        "inputColumns": [
+            "power",
+            "voltage",
+            "current",
+            "temperature"
+        ],
+        "headers": {
+            "Content-Type": "application/json",
+            "X-API-Key": "wind-turbine-api"
+        },
+        "timeoutMs": 5000,
+        "sensorTypes": [
+            "wgdc_avg_TriGri_PwrReact",
+            "wgdc_avg_TriGri_PF",
+            "wgdc_avg_TriGri_PwrAt",
+            "wgdc_avg_TriGri_PhV",
+            "wtur_avg_ExtPwrReactSp",
+            "wrot_avg_TmpPwrSply_ValBl1",
+            "wtur_avg_PwrRedCau",
+            "wgdc_avg_TriGri_A",
+            "wgdc_avg_GdcTmp_TrfGn"
+        ],
+        "influxDbUrl": "http://10.0.0.142:8086",
+        "influxDbToken": "qr01QGD03UfJgiYVK6ncIctfCccCZHpQvuqynMKb8RXf0nnfrFRvi-_VjuyMl3UIjvUx0Mi_wnrCXvrzxvr0WA==",
+        "influxDbOrg": "twinarcprodev",
+        "influxDbBucket": "Rules"
+    },
+    {
+        "modelType": "nacelle",
+        "modelName": "Nacelle Orientation Model",
+        "endpointUrl": "http://dt-windmill-nacelle-rs-dev.twin-dev.svc.cluster.local:8000/v1/wind_turbine/nacelle/rules_engine/",
+        "inputColumns": [
+            "direction",
+            "wind_speed",
+            "temperature"
+        ],
+        "headers": {
+            "Content-Type": "application/json",
+            "X-API-Key": "wind-turbine-api"
+        },
+        "timeoutMs": 5000,
+        "sensorTypes": [
+            "wnac_avg_Dir",
+            "wnac_avg_Wdir1",
+            "wnac_avg_Wdir2",
+            "wnac_max_Dir",
+            "wnac_max_Wdir1",
+            "wnac_max_Wdir2",
+            "wnac_min_Dir",
+            "wnac_min_Wdir1",
+            "wnac_min_Wdir2"
+        ],
+        "influxDbUrl": "http://10.0.0.142:8086",
+        "influxDbToken": "qr01QGD03UfJgiYVK6ncIctfCccCZHpQvuqynMKb8RXf0nnfrFRvi-_VjuyMl3UIjvUx0Mi_wnrCXvrzxvr0WA==",
+        "influxDbOrg": "twinarcprodev",
+        "influxDbBucket": "Rules"
+    }
+]

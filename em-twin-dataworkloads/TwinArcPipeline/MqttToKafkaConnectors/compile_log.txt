@@ -1,0 +1,46 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------< com.eminds:MqttToKafkaConnectors >------------------
+[INFO] Building MqttToKafkaConnectors 1.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ MqttToKafkaConnectors ---
+[INFO] Deleting C:\Users\Gunasekaran.M\OneDrive - Enterprise Minds\Desktop\Data WorkLoads\em-twin-dataworkloads\TwinArcPipeline\MqttToKafkaConnectors\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ MqttToKafkaConnectors ---
+[INFO] Copying 2 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.10.1:compile (default-compile) @ MqttToKafkaConnectors ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 12 source files to C:\Users\Gunasekaran.M\OneDrive - Enterprise Minds\Desktop\Data WorkLoads\em-twin-dataworkloads\TwinArcPipeline\MqttToKafkaConnectors\target\classes
+[INFO] /C:/Users/Gunasekaran.M/OneDrive - Enterprise Minds/Desktop/Data WorkLoads/em-twin-dataworkloads/TwinArcPipeline/MqttToKafkaConnectors/src/main/java/com/eminds/MqttToKafkaConnectors.java: Some input files use or override a deprecated API.
+[INFO] /C:/Users/Gunasekaran.M/OneDrive - Enterprise Minds/Desktop/Data WorkLoads/em-twin-dataworkloads/TwinArcPipeline/MqttToKafkaConnectors/src/main/java/com/eminds/MqttToKafkaConnectors.java: Recompile with -Xlint:deprecation for details.
+[INFO] /C:/Users/Gunasekaran.M/OneDrive - Enterprise Minds/Desktop/Data WorkLoads/em-twin-dataworkloads/TwinArcPipeline/MqttToKafkaConnectors/src/main/java/com/eminds/sources/OutputConfigSource.java: C:\Users\Gunasekaran.M\OneDrive - Enterprise Minds\Desktop\Data WorkLoads\em-twin-dataworkloads\TwinArcPipeline\MqttToKafkaConnectors\src\main\java\com\eminds\sources\OutputConfigSource.java uses unchecked or unsafe operations.
+[INFO] /C:/Users/Gunasekaran.M/OneDrive - Enterprise Minds/Desktop/Data WorkLoads/em-twin-dataworkloads/TwinArcPipeline/MqttToKafkaConnectors/src/main/java/com/eminds/sources/OutputConfigSource.java: Recompile with -Xlint:unchecked for details.
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/Gunasekaran.M/OneDrive - Enterprise Minds/Desktop/Data WorkLoads/em-twin-dataworkloads/TwinArcPipeline/MqttToKafkaConnectors/src/main/java/com/eminds/utils/KafkaUtils.java:[362,36] cannot find symbol
+  symbol:   variable DEFAULT_API_TIMEOUT_MS_CONFIG
+  location: class org.apache.kafka.clients.admin.AdminClientConfig
+[INFO] 1 error
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  8.330 s
+[INFO] Finished at: 2025-12-11T16:37:53+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project MqttToKafkaConnectors: Compilation failure
+[ERROR] /C:/Users/Gunasekaran.M/OneDrive - Enterprise Minds/Desktop/Data WorkLoads/em-twin-dataworkloads/TwinArcPipeline/MqttToKafkaConnectors/src/main/java/com/eminds/utils/KafkaUtils.java:[362,36] cannot find symbol
+[ERROR]   symbol:   variable DEFAULT_API_TIMEOUT_MS_CONFIG
+[ERROR]   location: class org.apache.kafka.clients.admin.AdminClientConfig
+[ERROR] 
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
