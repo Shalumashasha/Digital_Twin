@@ -1,0 +1,120 @@
+{
+    "turbine80": {
+        "status": "active",
+            "gearbox": {
+                "status": "active",
+                "node_count": 7,
+                "node_id": [
+                    "alarm_system",
+                    "wtrm_avg_TrmTmp_Gbx",
+                    "wtrm_avg_TrmTmp_GbxBrg452",
+                    "wtrm_avg_TrmTmp_GbxBrg151",
+                    "wtrm_avg_Gbx_OilPres",
+                    "wgen_avg_Spd",
+                    "wgdc_avg_TriGri_PwrAt"
+                ],
+                "sensors": {
+                    "alarm_system": "Alarm System Status",
+                    "wtrm_avg_TrmTmp_Gbx": "Gearbox Transmission Temperature",
+                    "wtrm_avg_TrmTmp_GbxBrg452": "Gearbox Bearing 452 Temperature",
+                    "wtrm_avg_TrmTmp_GbxBrg151": "Gearbox Bearing 151 Temperature",
+                    "wtrm_avg_Gbx_OilPres": "Gearbox Oil Pressure",
+                    "wgen_avg_Spd": "Generator Speed",
+                    "wgdc_avg_TriGri_PwrAt": "Grid Active Power (3-Phase)"
+                }
+        },
+        "bladepitch": {
+                "status": "inactive",
+                "node_count": 12,
+                "node_id": [
+                    "wrot_avg_TmpCpt_Bl1",
+                    "wrot_avg_TmpHtSinkPco_Bl1",
+                    "wrot_avg_RotSt_Bl1_PDU",
+                    "wrot_avg_TmpPwrSply_ValBl1",
+                    "wrot_avg_TmpCpt_Bl2",
+                    "wrot_avg_TmpHtSinkPco_Bl2",
+                    "wrot_avg_TmpPDU_ValBl2",
+                    "wrot_avg_TmpPwrSply_ValBl2",
+                    "wrot_avg_TmpCpt_Bl3",
+                    "wrot_avg_TmpHtSinkPco_Bl3",
+                    "wrot_avg_TmpPDU_ValBl3",
+                    "wrot_avg_TmpPwrSply_ValBl3"
+                ],
+                "sensors": {
+                    "wrot_avg_TmpCpt_Bl1": "Blade 1 Control Panel Temperature",
+                    "wrot_avg_TmpHtSinkPco_Bl1": "Blade 1 Power Converter Heat Sink Temperature",
+                    "wrot_avg_RotSt_Bl1_PDU": "Blade 1 Status - Power Distribution Unit",
+                    "wrot_avg_TmpPwrSply_ValBl1": "Blade 1 Power Supply Temperature",
+                    "wrot_avg_TmpCpt_Bl2": "Blade 2 Control Panel Temperature",
+                    "wrot_avg_TmpHtSinkPco_Bl2": "Blade 2 Power Converter Heat Sink Temperature",
+                    "wrot_avg_TmpPDU_ValBl2": "Blade 2 PDU Temperature",
+                    "wrot_avg_TmpPwrSply_ValBl2": "Blade 2 Power Supply Temperature",
+                    "wrot_avg_TmpCpt_Bl3": "Blade 3 Control Panel Temperature",
+                    "wrot_avg_TmpHtSinkPco_Bl3": "Blade 3 Power Converter Heat Sink Temperature",
+                    "wrot_avg_TmpPDU_ValBl3": "Blade 3 PDU Temperature",
+                    "wrot_avg_TmpPwrSply_ValBl3": "Blade 3 Power Supply Temperature"
+                }
+        },
+        "generatorgrid": {
+                "status": "inactive",
+                "node_count": 13,
+                "node_id": [
+                    "wgdc_avg_TriGri_Hz",
+                    "wgdc_max_TriGri_Hz",
+                    "wgdc_min_TriGri_Hz",
+                    "wgdc_avg_TriGri_PF",
+                    "wgdc_max_TriGri_PF",
+                    "wgdc_sdv_TriGri_PF",
+                    "wgdc_avg_TriGri_PwrReact",
+                    "wgdc_max_TriGri_PwrReact",
+                    "wgdc_avg_LoVTmp",
+                    "wgdc_avg_GdcTmp_TrfGn",
+                    "wgdc_max_GdcTmp_TrfGn",
+                    "wtrm_avg_TrmTmp_GnBrgDE",
+                    "wtrm_avg_TrmTmp_GnBrgNDE"
+                ],
+                "sensors": {
+                    "wgdc_avg_TriGri_Hz": "Grid Frequency Avg",
+                    "wgdc_max_TriGri_Hz": "Grid Frequency Max",
+                    "wgdc_min_TriGri_Hz": "Grid Frequency Min",
+                    "wgdc_avg_TriGri_PF": "Grid Power Factor Avg",
+                    "wgdc_max_TriGri_PF": "Grid Power Factor Max",
+                    "wgdc_sdv_TriGri_PF": "Grid Power Factor Std Dev",
+                    "wgdc_avg_TriGri_PwrReact": "Grid Reactive Power Avg",
+                    "wgdc_max_TriGri_PwrReact": "Grid Reactive Power Max",
+                    "wgdc_avg_LoVTmp": "Low-Voltage Section Temperature",
+                    "wgdc_avg_GdcTmp_TrfGn": "Generator Transformer Temperature Avg",
+                    "wgdc_max_GdcTmp_TrfGn": "Generator Transformer Temperature Max",
+                    "wtrm_avg_TrmTmp_GnBrgDE": "Generator Bearing Drive-End Temperature Avg",
+                    "wtrm_avg_TrmTmp_GnBrgNDE": "Generator Bearing Non-Drive-End Temperature Avg"
+
+                }
+        },
+        "nacelle": {
+                "status": "active",
+                "node_count": 9,
+                "node_id": [
+                    "wnac_avg_Dir",
+                    "wnac_avg_Wdir1",
+                    "wnac_avg_Wdir2",
+                    "wnac_max_Dir",
+                    "wnac_max_Wdir1",
+                    "wnac_max_Wdir2",
+                    "wnac_min_Dir",
+                    "wnac_min_Wdir1",
+                    "wnac_min_Wdir2"
+                ],
+                "sensors": {
+                    "wnac_avg_Dir": "Nacelle Direction Avg",
+                    "wnac_avg_Wdir1": "Wind Direction Sensor 1 Avg",
+                    "wnac_avg_Wdir2": "Wind Direction Sensor 2 Avg",
+                    "wnac_max_Dir": "Nacelle Direction Max",
+                    "wnac_max_Wdir1": "Wind Direction Sensor 1 Max",
+                    "wnac_max_Wdir2": "Wind Direction Sensor 2 Max",
+                    "wnac_min_Dir": "Nacelle Direction Min",
+                    "wnac_min_Wdir1": "Wind Direction Sensor 1 Min",
+                    "wnac_min_Wdir2": "Wind Direction Sensor 2 Min"
+                }
+        }
+    }
+}

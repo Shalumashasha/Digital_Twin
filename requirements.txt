@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+minio
+ujson
+python-multipart
